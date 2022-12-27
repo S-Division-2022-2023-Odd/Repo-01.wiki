@@ -48,6 +48,8 @@
 ## SELECTED DESIGN
 
 ![image](https://user-images.githubusercontent.com/120085657/209630620-93717a0f-16b4-4ec1-944f-887c6c44bbda.png)
+![1](https://user-images.githubusercontent.com/120085657/209633744-a0ba9820-3887-414e-a3a9-cf5eb66e1596.jpg)
+
 
 
 ***
