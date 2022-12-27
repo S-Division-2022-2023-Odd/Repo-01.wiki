@@ -1,5 +1,5 @@
 # Concept Selection 
-## ##1. Assign Weights to Objectives
+## 1. Assign Weights to Objectives
 |SI NO|OBJECTIVES|WEIGHTS|
 |-----|----------|-------|
 |1|Safety|9|
@@ -10,7 +10,7 @@
 
 
 
-##  # 2.PUGH CHART FOR CONCEPT DESIGN SELECTION
+##   2.PUGH CHART FOR CONCEPT DESIGN SELECTION
 |SI NO|OBJECTIVES|SCORES|CONCEPT DESIGN 1|CONCEPT DESIGN 2|COCEPT DESIGN 3|CONCEPT DESIGN 4|
 |-----|----------|------|----------------|----------------|---------------|----------------|
 |1|SAFETY|9|+|Datum|++|+|
@@ -22,7 +22,7 @@
 ||NEGATIVE SCORE||8|0|5|8|
 ||TOTAL SCORE||10|0|37|28|
 
-## ## 3.JUSTIFICATION
+##  3.JUSTIFICATION
 |DESIGN NO|OBJECTIVES|SCORE ALLOTED|JUSTIFICATION FOR THE SCORE|
 |---------|----------|-------------|---------------------------|
 |1|SAFETY|+|It is safer than the Datum|
@@ -45,6 +45,10 @@
 ||PORTABILITY|+|It is more portable|
 ||USE OF STANDARD PARTS|+|It has more standard parts than datum|
 ||COST|++|It is most costlier than datum|
+## SELECTED DESIGN
+
+![image](https://user-images.githubusercontent.com/120085657/209630620-93717a0f-16b4-4ec1-944f-887c6c44bbda.png)
+
 
 ***
 
