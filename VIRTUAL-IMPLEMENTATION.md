@@ -31,6 +31,9 @@
 
 
 ## 3.HOLDING UNIT
+## FLOWCHART FOR HOLDING UNIT
+![Screenshot_11](https://user-images.githubusercontent.com/120125342/213524897-2f689015-4935-4ae3-ab48-4cd4f1d3bad0.png)
+
 ## BILL OF MATERIAL
 |SL NO|COMPONENT|QUANTITY|
 |-----|---------|--------|
