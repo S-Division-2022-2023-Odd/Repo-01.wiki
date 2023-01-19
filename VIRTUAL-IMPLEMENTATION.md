@@ -10,6 +10,14 @@
 ![image](https://user-images.githubusercontent.com/120085657/213471312-b208bc48-6ebf-48d7-b1a9-b8f0cd55061f.png)
 ## BILL OF MATERIAL
 |SL NO|COMPONENT|QUANTITY|
+|-----|---------|--------|
+|1|FOAM SHEET|1|
+|2|AURDINO MEGA 2560|1|
+|3|RELAY|1|
+|4|CYLINDRICAL ROD|2|
+|5|RACK|1|
+|6|PINION|1|
+|7|SERVO MOTOR|1|
 
 
 ## 3.HOLDING UNIT
