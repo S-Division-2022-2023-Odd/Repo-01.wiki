@@ -1,5 +1,8 @@
 # 3D MODELLING
 ## 1.INDICATION UNIT
+## FLOWCHART
+![Screenshot_12](https://user-images.githubusercontent.com/120125342/213525124-13344408-c929-4819-8ddb-2552bbf67edd.png)
+
 ## BILL OF MATERIAL
 |SL NO|COMPONENT|QUANTITY|
 |-----|---------|--------|
