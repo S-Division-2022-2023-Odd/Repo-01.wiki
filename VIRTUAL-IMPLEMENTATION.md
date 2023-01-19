@@ -4,11 +4,12 @@
 ![Screenshot_20230119_202210](https://user-images.githubusercontent.com/120085657/213474980-56a1f206-0d5e-4612-9c09-f31e0f8b9aba.png)
 ![Screenshot_20230119_202219](https://user-images.githubusercontent.com/120085657/213475049-87552df5-e6df-4f37-8c41-d39628edf847.png)
 ![Screenshot_20230119_202241](https://user-images.githubusercontent.com/120085657/213475093-8a04b6a8-c604-4a42-869a-5385e89ea52d.png)
-_
 ### FLOWCHART
 ![Screenshot_20230119_200339](https://user-images.githubusercontent.com/120085657/213470137-dbe7dfed-ee77-40e1-9ecd-61e8702d246e.png)
 ### CIRCUIT DIAGRAM
 ![image](https://user-images.githubusercontent.com/120085657/213471312-b208bc48-6ebf-48d7-b1a9-b8f0cd55061f.png)
+## BILL OF MATERIAL
+|SL NO|COMPONENT|QUANTITY|
 
 
 ## 3.HOLDING UNIT
