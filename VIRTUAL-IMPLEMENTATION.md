@@ -15,14 +15,14 @@
 
 
 ## BILL OF MATERIAL
-|SL NO|COMPONENT|QUANTITY||DIMENSIONS|
-|-----|---------|--------||------------|
+|SL NO|COMPONENT|QUANTITY|DIMENSIONS|
+|-----|---------|--------|----------|
 |1|LED LIGHTS|2|
 |2|ARDUINO MEGA 2560|1|
 |3|JUMPER WIRES(MALE TO MALE)|25|
 |4|JUMPER WIRES(FEMALE TO FEMALE)|25|
-|5|BREADBOARD|1||55 mm x 85 cm x 10 mm|
-|6|FOAM SHEET|1||300 mm x 200mm x 10mm|
+|5|BREADBOARD|1|55 mm x 85 mm x 10 mm|
+|6|FOAM SHEET|1|300 mm x 200mm x 10mm|
 |7|IR SENSOR|1|
 ## 2.DRAWING UNIT
 ![Screenshot_20230119_202210](https://user-images.githubusercontent.com/120085657/213474980-56a1f206-0d5e-4612-9c09-f31e0f8b9aba.png)
