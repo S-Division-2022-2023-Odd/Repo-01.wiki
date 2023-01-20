@@ -3,19 +3,10 @@
 ## FLOWCHART
 ![Screenshot_12](https://user-images.githubusercontent.com/120125342/213525124-13344408-c929-4819-8ddb-2552bbf67edd.png)
 
-## 3d models
-![led 1](https://user-images.githubusercontent.com/120125342/213607621-05709c0e-5d32-4e26-9de2-94d66b629965.png)
-![led 2](https://user-images.githubusercontent.com/120125342/213607636-70985bd0-e0d3-4948-9357-193584fe2289.png)
-![led 3](https://user-images.githubusercontent.com/120125342/213607651-1fb03cc3-4076-48ba-b76d-e05472d0698c.png)
-![led 4](https://user-images.githubusercontent.com/120125342/213607665-3fcfd5ce-6e28-4c41-acc4-68ff17b6eec2.png)
-![Screenshot_13](https://user-images.githubusercontent.com/120125342/213607685-71f9b583-cd2c-4070-83ab-4f88a5751d7d.png)
-
-
-
 ## BILL OF MATERIAL
 |SL NO|COMPONENT|QUANTITY|
 |-----|---------|--------|
-|1|LED LIGHTS|2|
+|1|LED LIGHTS|4|
 |2|ARDUINO MEGA 2560|1|
 |3|JUMPER WIRES(MALE TO MALE)|25|
 |4|JUMPER WIRES(FEMALE TO FEMALE)|25|
@@ -49,6 +40,17 @@
 ## 3.HOLDING UNIT
 ## FLOWCHART FOR HOLDING UNIT
 ![Screenshot_11](https://user-images.githubusercontent.com/120125342/213524897-2f689015-4935-4ae3-ab48-4cd4f1d3bad0.png)
+## 3D DIAGRAMS 
+1. ROTATING SHEET
+![Screenshot_1](https://user-images.githubusercontent.com/120121124/213608316-ad46cb8d-9769-4779-bcdb-96e753d6232b.png)
+2. GEAR 
+![Screenshot_2](https://user-images.githubusercontent.com/120121124/213608351-98cb0fc4-051d-43e3-af75-4bfc40d09790.png)
+3. BASE 
+![Screenshot_4](https://user-images.githubusercontent.com/120121124/213608500-a33a1b5e-0c78-4e55-9eb8-086edd5f14ea.png)
+4. ACRYLIC SHEET (THICKNESS = 0.1 CM)
+![Screenshot_3](https://user-images.githubusercontent.com/120121124/213608544-e0910441-6e25-4bcf-ac8a-c4dd2f51309c.png)
+
+
 
 ## BILL OF MATERIAL
 |SL NO|COMPONENT|QUANTITY|
@@ -62,3 +64,12 @@
 |7|ARDUINO MEGA 2560|1|
 |8|WIRES|15|
 |9|JUMPER WIRES|20|
+## 4. ASSEMBLED MODEL
+## BILL OF MATERIAL
+|SL NO|COMPONENT|QUANTITY|
+|-----|---------|--------|
+|1|FOAM SHEET|3|
+|2|ACRYLIC SHEET|3|
+|3|LED LIGHTS|4|
+|4|ARDUINO MEGA|1|
+|5|GEAR|
