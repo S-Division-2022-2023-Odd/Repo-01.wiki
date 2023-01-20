@@ -1,5 +1,5 @@
 # 3D MODELLING
-## 1.INDICATION UNIT
+## 3.INDICATION UNIT
 ## FLOWCHART
 ![Screenshot_16](https://user-images.githubusercontent.com/120125342/213614211-fdd336f9-df15-4b2a-9cb1-3b9c601d2f58.png)
 
@@ -24,7 +24,7 @@
 |5|BREADBOARD|1|55 mm x 85 mm x 10 mm|
 |6|FOAM SHEET|1|500 mm x 300mm x 10mm|
 |7|IR SENSOR|1|
-## 2.DRAWING UNIT
+## 1.DRAWING UNIT
 ![Screenshot_20230119_202210](https://user-images.githubusercontent.com/120085657/213474980-56a1f206-0d5e-4612-9c09-f31e0f8b9aba.png)
 ![Screenshot_20230119_202219](https://user-images.githubusercontent.com/120085657/213475049-87552df5-e6df-4f37-8c41-d39628edf847.png)
 ![Screenshot_20230119_202241](https://user-images.githubusercontent.com/120085657/213475093-8a04b6a8-c604-4a42-869a-5385e89ea52d.png)
@@ -49,7 +49,7 @@
 |9|WIRES|10|
 
 
-## 3.HOLDING UNIT
+## 2.HOLDING UNIT
 ## FLOWCHART FOR HOLDING UNIT
 ![holding unit](https://user-images.githubusercontent.com/120125342/213619321-dd890a9d-404a-4dad-8079-b86c63c53bfa.png)
 
