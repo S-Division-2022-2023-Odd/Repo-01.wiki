@@ -27,24 +27,24 @@
 
 ## 2.HOLDING UNIT
 
-### FLOWCHART 
+## FLOWCHART FOR HOLDING UNIT
 
 ![holding unit](https://user-images.githubusercontent.com/120125342/213619321-dd890a9d-404a-4dad-8079-b86c63c53bfa.png)
 
-### 3D DIAGRAM 
+## 3D DIAGRAMS 
 
 ![Screenshot_9](https://user-images.githubusercontent.com/120121124/213774477-49d10664-2504-43dc-8bf1-d754ad33d6fc.png)
 ![Screenshot_10](https://user-images.githubusercontent.com/120121124/213774564-d6d74b8a-22d7-4321-9a22-16bbedf5b7bf.png)
 
 ![Screenshot_11](https://user-images.githubusercontent.com/120121124/213774578-c5c85e4a-d889-45c2-9ad9-6f05bd052fcf.png)
 
-### CIRCUIT DIAGRAM
+##CIRCUIT DIAGRAM
 
 ![Screenshot_7](https://user-images.githubusercontent.com/120121124/213775582-a4b070ec-5bb9-47d1-aef8-a4e308838170.png)
 
 
 
-### BILL OF MATERIAL
+## BILL OF MATERIAL
 |SL NO|COMPONENT|DESCRIPTION|QUANTITY|
 |-----|---------|-----------|--------|
 |1|ACRYLIC SHEET|150MM*15MM|1|
@@ -57,21 +57,21 @@
 |9|JUMPER WIRES|MALE TO MALE,FEMALE TO FEMALE,MALE TO FEMALE|35|
 
 ## 3.INDICATION UNIT
-### FLOWCHART
+## FLOWCHART
 ![Screenshot_16](https://user-images.githubusercontent.com/120125342/213614211-fdd336f9-df15-4b2a-9cb1-3b9c601d2f58.png)
 
 
-### CIRCUIT DIAGRAM
+## CIRCUIT DIAGRAM
 ![Screenshot_15](https://user-images.githubusercontent.com/120125342/213613446-6e6c5852-e82b-4796-82fc-4a3ef30d28aa.png)
 
 
 
-### 3D models 
+## 3D models 
 ![led 1](https://user-images.githubusercontent.com/120125342/213612409-120bec05-fff4-4de7-9d91-5f50150b2f97.png)
 ![led 3](https://user-images.githubusercontent.com/120125342/213612425-159c761f-227f-4342-ac01-394936a2b5c1.png)
 
 
-### BILL OF MATERIAL
+## BILL OF MATERIAL
 |SL NO|COMPONENT|QUANTITY|DIMENSIONS|
 |-----|---------|--------|----------|
 |1|LED LIGHTS|2|
@@ -80,11 +80,9 @@
 |4|JUMPER WIRES(FEMALE TO FEMALE)|25|
 |5|BREADBOARD|1|55 mm x 85 mm x 10 mm|
 |6|FOAM SHEET|1|500 mm x 300mm x 10mm|
-|7|IR SENSOR|-|1|
-
-## 4.ASSEMBLED COMPLETE MODEL
+|7|IR SENSOR|1|
 
 
-### flowchart for final assembly
+## flowchart for final assembly
 ![flowchart 1](https://user-images.githubusercontent.com/120125342/213610802-d0229054-750e-4d52-82a5-1c5944afef45.png)
 
