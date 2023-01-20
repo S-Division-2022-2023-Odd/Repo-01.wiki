@@ -3,6 +3,10 @@
 ## FLOWCHART
 ![Screenshot_14](https://user-images.githubusercontent.com/120125342/213612754-af7a4a51-e718-4728-8964-a0b1e6573a40.png)
 
+## CIRCUIT DIAGRAM
+![Screenshot_15](https://user-images.githubusercontent.com/120125342/213613446-6e6c5852-e82b-4796-82fc-4a3ef30d28aa.png)
+
+
 
 ## 3D models 
 ![led 1](https://user-images.githubusercontent.com/120125342/213612409-120bec05-fff4-4de7-9d91-5f50150b2f97.png)
