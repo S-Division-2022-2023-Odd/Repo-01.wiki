@@ -29,8 +29,9 @@
 ![Screenshot_20230119_202219](https://user-images.githubusercontent.com/120085657/213475049-87552df5-e6df-4f37-8c41-d39628edf847.png)
 ![Screenshot_20230119_202241](https://user-images.githubusercontent.com/120085657/213475093-8a04b6a8-c604-4a42-869a-5385e89ea52d.png)
 ### FLOWCHART
+![drawing unit](https://user-images.githubusercontent.com/120125342/213621336-d0d476b5-6a32-4408-a2de-7d9638a5b3a9.png)
 
-![flowchart 2](https://user-images.githubusercontent.com/120125342/213526039-a796be8b-0e3f-4216-a666-7c226b2c8c39.png)
+
 
 ### CIRCUIT DIAGRAM
 ![image](https://user-images.githubusercontent.com/120085657/213471312-b208bc48-6ebf-48d7-b1a9-b8f0cd55061f.png)
