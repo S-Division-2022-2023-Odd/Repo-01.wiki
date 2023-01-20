@@ -1,7 +1,8 @@
 # 3D MODELLING
 ## 1.INDICATION UNIT
 ## FLOWCHART
-![Screenshot_14](https://user-images.githubusercontent.com/120125342/213612754-af7a4a51-e718-4728-8964-a0b1e6573a40.png)
+![Screenshot_16](https://user-images.githubusercontent.com/120125342/213614211-fdd336f9-df15-4b2a-9cb1-3b9c601d2f58.png)
+
 
 ## CIRCUIT DIAGRAM
 ![Screenshot_15](https://user-images.githubusercontent.com/120125342/213613446-6e6c5852-e82b-4796-82fc-4a3ef30d28aa.png)
@@ -14,14 +15,14 @@
 
 
 ## BILL OF MATERIAL
-|SL NO|COMPONENT|QUANTITY|
-|-----|---------|--------|
+|SL NO|COMPONENT|QUANTITY||DIMENSIONS|
+|-----|---------|--------||------------|
 |1|LED LIGHTS|2|
 |2|ARDUINO MEGA 2560|1|
 |3|JUMPER WIRES(MALE TO MALE)|25|
 |4|JUMPER WIRES(FEMALE TO FEMALE)|25|
-|5|BREADBOARD|1|
-|6|FOAM SHEET|1|
+|5|BREADBOARD|1||55 mm x 85 cm x 10 mm|
+|6|FOAM SHEET|1||300 mm x 200mm x 10mm|
 |7|IR SENSOR|1|
 ## 2.DRAWING UNIT
 ![Screenshot_20230119_202210](https://user-images.githubusercontent.com/120085657/213474980-56a1f206-0d5e-4612-9c09-f31e0f8b9aba.png)
