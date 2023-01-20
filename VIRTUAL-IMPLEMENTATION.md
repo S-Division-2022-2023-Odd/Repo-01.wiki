@@ -26,7 +26,7 @@
 ![Screenshot_20230119_202219](https://user-images.githubusercontent.com/120085657/213475049-87552df5-e6df-4f37-8c41-d39628edf847.png)
 ![Screenshot_20230119_202241](https://user-images.githubusercontent.com/120085657/213475093-8a04b6a8-c604-4a42-869a-5385e89ea52d.png)
 ### FLOWCHART
-![Screenshot_20230119_200339](https://user-images.githubusercontent.com/120085657/213470137-dbe7dfed-ee77-40e1-9ecd-61e8702d246e.png)
+
 ![flowchart 2](https://user-images.githubusercontent.com/120125342/213526039-a796be8b-0e3f-4216-a666-7c226b2c8c39.png)
 
 ### CIRCUIT DIAGRAM
@@ -94,4 +94,7 @@
 |15|PINION|1|
 |16|PAPER HOLDING CLIPS|6|
 |17|L CLAMPS|10|
+
+## flowchart for final assembly
+![flowchart 1](https://user-images.githubusercontent.com/120125342/213610802-d0229054-750e-4d52-82a5-1c5944afef45.png)
 
