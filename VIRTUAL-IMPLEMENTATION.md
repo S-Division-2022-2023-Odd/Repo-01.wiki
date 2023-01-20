@@ -26,57 +26,35 @@
 
 
 ## 2.HOLDING UNIT
+
 ## FLOWCHART FOR HOLDING UNIT
+
 ![holding unit](https://user-images.githubusercontent.com/120125342/213619321-dd890a9d-404a-4dad-8079-b86c63c53bfa.png)
 
 ## 3D DIAGRAMS 
-1. ROTATING SHEET
-![Screenshot_1](https://user-images.githubusercontent.com/120121124/213608316-ad46cb8d-9769-4779-bcdb-96e753d6232b.png)
-2. GEAR 
-![Screenshot_2](https://user-images.githubusercontent.com/120121124/213608351-98cb0fc4-051d-43e3-af75-4bfc40d09790.png)
-3. BASE 
-![Screenshot_4](https://user-images.githubusercontent.com/120121124/213608500-a33a1b5e-0c78-4e55-9eb8-086edd5f14ea.png)
-4. ACRYLIC SHEET (THICKNESS = 0.1 CM)
-![Screenshot_3](https://user-images.githubusercontent.com/120121124/213608544-e0910441-6e25-4bcf-ac8a-c4dd2f51309c.png)
-## CIRCUIT DIAGRAM
 
+![Screenshot_9](https://user-images.githubusercontent.com/120121124/213774477-49d10664-2504-43dc-8bf1-d754ad33d6fc.png)
+![Screenshot_10](https://user-images.githubusercontent.com/120121124/213774564-d6d74b8a-22d7-4321-9a22-16bbedf5b7bf.png)
+
+![Screenshot_11](https://user-images.githubusercontent.com/120121124/213774578-c5c85e4a-d889-45c2-9ad9-6f05bd052fcf.png)
+
+##CIRCUIT DIAGRAM
+
+![Screenshot_7](https://user-images.githubusercontent.com/120121124/213775582-a4b070ec-5bb9-47d1-aef8-a4e308838170.png)
 
 
 
 ## BILL OF MATERIAL
-|SL NO|COMPONENT|QUANTITY|
-|-----|---------|--------|
-|1|ACRYLIC SHEET|2|
-|2|GLUE GUN|1|
-|3|DC MOTOR|1|
-|4|GEAR|2|
-|5|FOAM SHEET|1|
-|6|PAPER HOLDING CLIPS|6|
-|7|ARDUINO MEGA 2560|1|
-|8|WIRES|15|
-|9|JUMPER WIRES|20|
-|10|L CLAMPS|4|
-## 4. ASSEMBLED MODEL
-## BILL OF MATERIAL
-|SL NO|COMPONENT|QUANTITY|
-|-----|---------|--------|
-|1|FOAM SHEET|3|
-|2|ACRYLIC SHEET|3|
-|3|LED LIGHTS|2|
-|4|ARDUINO MEGA|2|
-|5|GEAR|15|
-|6|DC MOTOR|2|
-|7|RELAY|1|
-|8|JUMPER WIRES(MALE TO MALE)|35|
-|9|JUMPER WIRES(FEMALE TO FEMALE)|35|
-|10|WIRES|30|
-|11|GLUE GUN|1|
-|12|IR SENSOR|1|
-|13|CYLINDRICAL ROD|2|
-|14|RACK|1|
-|15|PINION|1|
-|16|PAPER HOLDING CLIPS|6|
-|17|L CLAMPS|10|
+|SL NO|COMPONENT|DESCRIPTION|QUANTITY|
+|-----|---------|-----------|--------|
+|1|ACRYLIC SHEET|150MM*15MM|1|
+|2|DC MOTOR|-|1|
+|4|GEAR|-|4|
+|5|FOAM SHEET|150MM*210MM*15MM|1|
+|6|PAPER HOLDING CLIPS|-|6|
+|7|ARDUINO MEGA 2560|-|1|
+|8|WIRES|-|15|
+|9|JUMPER WIRES|MALE TO MALE,FEMALE TO FEMALE,MALE TO FEMALE|35|
 
 ## 3.INDICATION UNIT
 ## FLOWCHART
@@ -103,6 +81,7 @@
 |5|BREADBOARD|1|55 mm x 85 mm x 10 mm|
 |6|FOAM SHEET|1|500 mm x 300mm x 10mm|
 |7|IR SENSOR|1|
+
 
 ## flowchart for final assembly
 ![flowchart 1](https://user-images.githubusercontent.com/120125342/213610802-d0229054-750e-4d52-82a5-1c5944afef45.png)
