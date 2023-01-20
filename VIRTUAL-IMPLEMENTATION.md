@@ -55,6 +55,8 @@
 ![Screenshot_4](https://user-images.githubusercontent.com/120121124/213608500-a33a1b5e-0c78-4e55-9eb8-086edd5f14ea.png)
 4. ACRYLIC SHEET (THICKNESS = 0.1 CM)
 ![Screenshot_3](https://user-images.githubusercontent.com/120121124/213608544-e0910441-6e25-4bcf-ac8a-c4dd2f51309c.png)
+## CIRCUIT DIAGRAM
+
 
 
 
