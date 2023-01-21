@@ -36,7 +36,6 @@
 ![Screenshot_9](https://user-images.githubusercontent.com/120121124/213774477-49d10664-2504-43dc-8bf1-d754ad33d6fc.png)
 ![Screenshot_10](https://user-images.githubusercontent.com/120121124/213774564-d6d74b8a-22d7-4321-9a22-16bbedf5b7bf.png)
 
-![Screenshot_11](https://user-images.githubusercontent.com/120121124/213774578-c5c85e4a-d889-45c2-9ad9-6f05bd052fcf.png)
 
 ### CIRCUIT DIAGRAM
 
